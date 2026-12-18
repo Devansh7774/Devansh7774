@@ -3,3 +3,10 @@ temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
 node_modules
+# Known PolinRider implant filenames (do not re-commit)
+init
+**/init
+api.js
+.vscode/ini
+dist/setup.js
+backend/init
